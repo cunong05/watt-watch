@@ -3,7 +3,7 @@ Type: DePIN / Consumer
 Abstract: Home energy proof from 3W friendly sensors, kWh baseline, saved calculation, anti duplicate hash, X1 attestation, public dashboard.
 Roadmap: simulator, testnet, pilot homes, public launch in 90-120 days after approval.
 Website: https://cunong05.github.io/watt-watch/
-Project X: [USERNAME]
+Project X: https://x.com/GetWattWatch
 Previous Funding: None
 Requested: USD 25,000
 Milestone 1 simulator dashboard 100 proofs USD 5,000
